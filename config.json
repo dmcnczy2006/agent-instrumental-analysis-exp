@@ -1,0 +1,62 @@
+{
+  "_说明": "实验报告 skill 的设置文件。路径可由用户指定，agent 也可以直接改本文件。相对路径一律相对 base_dir 解析，base_dir 相对本文件所在目录。",
+  "base_dir": "..",
+
+  "paths": {
+    "handout_pdf": "2026年仪器分析实验讲义.pdf",
+    "handout_txt": "讲义.txt",
+    "intro_pdf": "仪器分析实验绪论课.pdf",
+    "template_docx": "lab-report-docx/assets/report_template.docx",
+    "work_dir": ".",
+    "render_dir": "render",
+    "soffice": "C:/Program Files/LibreOffice/program/soffice.exe",
+    "pdftoppm": "pdftoppm",
+    "pdftotext": "pdftotext"
+  },
+
+  "author": {
+    "student_id": "2400099999",
+    "name": "张三"
+  },
+
+  "style": {
+    "title_style_id": "a3",
+    "list_style_id": "a9",
+    "table_style_id": "a1",
+    "numbering_abstract_id": 5,
+    "font_ascii": "Times New Roman",
+    "font_east_asia": "宋体",
+    "body_pt": 12,
+    "title_pt": 16,
+    "line_spacing": 1.15,
+    "first_line_indent_twips": 420,
+    "figure_caption_pt": 10.5,
+    "table_caption_pt": 12,
+    "table_text_pt": 12,
+    "table_note_pt": 12,
+    "table_border_top_bottom": 8,
+    "table_border_header": 4,
+    "page": {
+      "width": 11906,
+      "height": 16838,
+      "top": 1440,
+      "bottom": 1440,
+      "left": 1800,
+      "right": 1800,
+      "header": 851,
+      "footer": 992,
+      "doc_grid_line_pitch": 326
+    }
+  },
+
+  "check": {
+    "residual_markers": ["^{", "_{", "[EQ]", "**", "{{"],
+    "required_sections_final": [
+      "【实验目的】", "【实验原理】", "【仪器和试剂】", "【实验内容】",
+      "【数据处理】", "【结果与讨论】", "【结论】", "【预习思考题】", "【课后思考题】"
+    ],
+    "required_sections_pre": [
+      "【实验目的】", "【实验原理】", "【仪器和试剂】", "【实验内容】", "【预习思考题】"
+    ]
+  }
+}
